@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TastyHub Admin Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-login-page">
+
+<div class="login-box">
+
+    <h1>🔐 Admin Login</h1>
+    <p>TastyHub Management Panel</p>
+
+    <form id="adminLoginForm">
+
+        <input type="text" id="adminUsername"
+               placeholder="Admin Username" required>
+
+        <input type="password" id="adminPassword"
+               placeholder="Admin Password" required>
+
+        <button type="submit">Login to Admin</button>
+
+    </form>
+
+    <p id="loginMessage"></p>
+
+    <a href="index.html" class="back-link">← Back to Home</a>
+
+</div>
+
+<script>
+document.getElementById("adminLoginForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const username = document.getElementById("adminUsername").value.trim();
+    const password = document.getElementById("adminPassword").value;
+
+    const message = document.getElementById("loginMessage");
+
+    if (username === "admin" && password === "TastyHub@123") {
+
+        sessionStorage.setItem("tastyAdminLoggedIn", "true");
+
+        message.style.color = "green";
+        message.textContent = "Login successful!";
+
+        window.location.href = "admin.html";
+
+    } else {
+
+        message.style.color = "red";
+        message.textContent = "Invalid username or password!";
+
+    }
+
+});
+</script>
+
+</body>
+</html>

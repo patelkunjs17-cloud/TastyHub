@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TastyHub - Track Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🍔 TastyHub</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="tracking.html">Track Order</a>
+        <a href="admin.html">Admin</a>
+    </nav>
+</header>
+
+<section class="tracking-section" id="tracking">
+    <h2>🚚 Track Your Order</h2>
+
+    <input type="text" id="trackingInput"
+           placeholder="Enter Order ID">
+
+    <button onclick="trackOrder()">Track</button>
+
+    <div id="trackingResult"></div>
+</section>
+
+<footer>
+    <h2>🍔 TastyHub</h2>
+    <p>Good Food. Good Mood.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

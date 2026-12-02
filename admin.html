@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TastyHub - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="admin-navbar">
+    <div class="logo">🍔 TastyHub Admin</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="tracking.html">Track Order</a>
+        <a href="admin.html">Dashboard</a>
+        <button onclick="adminLogout()" class="admin-logout-btn">🔒 Logout</button>
+    </nav>
+</header>
+
+<section class="admin-section" id="admin">
+
+    <div class="admin-heading">
+        <div>
+            <h1>👨‍💻 Admin Dashboard</h1>
+            <p>Manage your TastyHub food delivery business.</p>
+        </div>
+    </div>
+
+    <!-- Statistics -->
+    <div class="admin-stats">
+
+        <div class="stat-card">
+            <div class="stat-icon">📦</div>
+            <h3 id="totalOrders">0</h3>
+            <p>Total Orders</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">💰</div>
+            <h3 id="totalRevenue">₹0</h3>
+            <p>Total Revenue</p>
+        </div>
+
+    </div>
+
+    <!-- Food Management -->
+<div class="food-management" id="foodManagement">
+
+    <h2>🍕 Food Management</h2>
+
+    <form id="addFoodForm">
+
+        <div class="food-inputs">
+
+            <input type="text" id="newFoodName"
+                   placeholder="Food Name" required>
+
+            <select id="newFoodCategory" required>
+                <option value="">Select Category</option>
+                <option value="Burger">Burger</option>
+                <option value="Pizza">Pizza</option>
+                <option value="Fries">Fries</option>
+                <option value="Drinks">Drinks</option>
+                <option value="Dessert">Dessert</option>
+            </select>
+
+            <input type="number" id="newFoodPrice"
+                   placeholder="Price (₹)" min="1" required>
+
+            <input type="text" id="newFoodImage"
+                   placeholder="Image filename (e.g. burger.jpg)" required>
+
+        </div>
+
+        <button type="submit" class="add-food-btn">
+            ➕ Add Food
+        </button>
+
+    </form>
+
+    <div id="adminFoodList"></div>
+
+</div>
+
+<!-- Order Management -->
+<div class="admin-orders" id="adminOrders">
+    <h2>📋 Order Management</h2>
+</div>
+
+</section>
+
+<footer class="admin-footer">
+    <h2>🍔 TastyHub</h2>
+    <p>Good Food. Good Mood.</p>
+    <p>Admin Panel</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
